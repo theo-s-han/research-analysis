@@ -736,6 +736,2842 @@
       "retainedAttempts": 966,
       "fallbackModels": [],
       "verifiedAt": "2026-11-19"
+    },
+    {
+      "sourceId": "f83b8dc1b834e06b1dd1142e29bc77fc",
+      "model": "Muse Wonder",
+      "effort": "max",
+      "provider": "Meta",
+      "harness": "Muse Code",
+      "harnessVersion": "1.4.5-R5426.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 44.475184642120105,
+      "frontierCode": 24.3916666666667,
+      "terminalBench": 47.474747474747495,
+      "sweAtlas": 61.559139784946204,
+      "costUsd": 7.591950058121872,
+      "costStatus": "priced",
+      "timeSeconds": 1632.33935608776,
+      "totalTokens": 15991791.1684859,
+      "turns": 201.093851250303,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "e00a520b90336304cd56ead289bb59f2",
+      "model": "Beam 1.0",
+      "effort": "미명시",
+      "provider": "Reflection",
+      "harness": "Mirror",
+      "harnessVersion": "0.1.8-aa.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.1.8-aa.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.1.8-aa.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.1.8-aa.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.1.8-aa.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.1.8-aa.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.1.8-aa.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 15.4770250896058,
+      "frontierCode": 4.75626262626263,
+      "terminalBench": 4.04040404040404,
+      "sweAtlas": 37.6344086021506,
+      "costUsd": 0.30843081634837477,
+      "costStatus": "priced",
+      "timeSeconds": 2427.05924027913,
+      "totalTokens": 5566504.12094059,
+      "turns": 97.6126859997828,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "c22f4fc2ed19f3839b073eee07189cb1",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "DeepSeek Harness",
+      "harnessVersion": "0.2.1rc2",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 37.381265613120505,
+      "frontierCode": 18.0170454545455,
+      "terminalBench": 36.8686868686869,
+      "sweAtlas": 57.258064516129004,
+      "costUsd": 0.6993111427025622,
+      "costStatus": "priced",
+      "timeSeconds": 3849.70183808515,
+      "totalTokens": 19811965.763468,
+      "turns": 135.110350820028,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "7814cb87040ea234c69eca79cd85486d",
+      "model": "Gemini 4 Carbon",
+      "effort": "high",
+      "provider": "Google",
+      "harness": "Antigravity CLI",
+      "harnessVersion": "1.4.3",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.4.3",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.3",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.4.3",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.3",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.4.3",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.3",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 55.465927826653605,
+      "frontierCode": 38.0416414141414,
+      "terminalBench": 64.6464646464647,
+      "sweAtlas": 63.709677419354804,
+      "costUsd": 9.750051288560172,
+      "costStatus": "priced",
+      "timeSeconds": 2015.47322678397,
+      "totalTokens": 15431286.6294939,
+      "turns": 186.188470728793,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "bdeb89e3a86551106e671c63fa1415bc",
+      "model": "Gemini 4 Argon",
+      "effort": "high",
+      "provider": "Google",
+      "harness": "Antigravity CLI",
+      "harnessVersion": "1.2.10",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.2.10",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.2.10",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.2.10",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.2.10",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.2.10",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.2.10",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 45.4992429673075,
+      "frontierCode": 24.8245454545455,
+      "terminalBench": 56.565656565656596,
+      "sweAtlas": 55.1075268817204,
+      "costUsd": 9.459023214443901,
+      "costStatus": "priced",
+      "timeSeconds": 2263.54945238677,
+      "totalTokens": 16446079.7342511,
+      "turns": 170.683800369284,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "37d7db5622db33bcc5c6824d564246e7",
+      "model": "Claude Fable 5.2",
+      "effort": "High, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.291",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 58.2357078853046,
+      "frontierCode": 48.737752525252496,
+      "terminalBench": 64.1414141414141,
+      "sweAtlas": 61.8279569892473,
+      "costUsd": 7.506833848955203,
+      "costStatus": "priced",
+      "timeSeconds": 1878.95953730857,
+      "totalTokens": 5117806.36583578,
+      "turns": 54.5703269251656,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 4.8",
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "09e56f8cd938c59b1a9a600141535ab0",
+      "model": "Claude Fable 5.2",
+      "effort": "Low, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.291",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 47.962684913652694,
+      "frontierCode": 30.9115151515152,
+      "terminalBench": 53.030303030303,
+      "sweAtlas": 59.9462365591398,
+      "costUsd": 2.4949967536178352,
+      "costStatus": "priced",
+      "timeSeconds": 801.233748017812,
+      "totalTokens": 1638980.60323667,
+      "turns": 22.1847778863908,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 4.8",
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "850219a44de5b013a6c14881408a5e46",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "ZCode",
+      "harnessVersion": "3.18.2",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3.18.2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.18.2",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3.18.2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.18.2",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3.18.2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.18.2",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 21.0987161942001,
+      "frontierCode": 21.0755555555556,
+      "terminalBench": 8.08080808080808,
+      "sweAtlas": 34.1397849462366,
+      "costUsd": 0.9701703161834675,
+      "costStatus": "priced",
+      "timeSeconds": 4540.42800743999,
+      "totalTokens": 37384593.5024981,
+      "turns": 210.400374714891,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "d04b23380964b9c6f01543ad9c6ae5cf",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "ZCode",
+      "harnessVersion": "3.18.2",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3.18.2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.18.2",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3.18.2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.18.2",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3.18.2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.18.2",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 36.8214624742044,
+      "frontierCode": 17.5106565656566,
+      "terminalBench": 38.383838383838395,
+      "sweAtlas": 54.5698924731183,
+      "costUsd": 0.5437107267431323,
+      "costStatus": "priced",
+      "timeSeconds": 2733.91591805148,
+      "totalTokens": 15223140.0042088,
+      "turns": 105.104974475942,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "b02d0ed1020688cc426aebb910ee1cd8",
+      "model": "Claude Fable 5.2",
+      "effort": "Medium, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.291",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 53.04187058759639,
+      "frontierCode": 35.819974747474696,
+      "terminalBench": 59.5959595959596,
+      "sweAtlas": 63.709677419354804,
+      "costUsd": 2.89038509425835,
+      "costStatus": "priced",
+      "timeSeconds": 907.758754398827,
+      "totalTokens": 1902882.24057782,
+      "turns": 25.6528185076572,
+      "retainedAttempts": 965,
+      "fallbackModels": [
+        "Claude Opus 4.8",
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "ab4f6cb89f990484067eca06109875b3",
+      "model": "Muse Ember",
+      "effort": "max",
+      "provider": "Meta",
+      "harness": "Muse Code",
+      "harnessVersion": "1.4.14-R7309.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 39.6886187140219,
+      "frontierCode": 20.792803030303002,
+      "terminalBench": 43.4343434343434,
+      "sweAtlas": 54.838709677419295,
+      "costUsd": 0.21644309772897935,
+      "costStatus": "priced",
+      "timeSeconds": 1191.15558498968,
+      "totalTokens": 21159542.4485174,
+      "turns": 225.425165634843,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "78442b1eea1f0b696ab08b6d12ec9354",
+      "model": "Claude Fable 5.2",
+      "effort": "Max, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.291",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 55.7395478983382,
+      "frontierCode": 43.6034595959596,
+      "terminalBench": 63.13131313131311,
+      "sweAtlas": 60.48387096774191,
+      "costUsd": 44.22449825671103,
+      "costStatus": "priced",
+      "timeSeconds": 7767.60231742153,
+      "totalTokens": 24031073.667264,
+      "turns": 214.439801238188,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 4.8",
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "8e5d9d2dc96b716e4d0b96706efc4548",
+      "model": "Gemini 4 Hydrogen",
+      "effort": "xhigh",
+      "provider": "Google",
+      "harness": "Antigravity CLI",
+      "harnessVersion": "1.5.8",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 52.31665933528839,
+      "frontierCode": 36.633914141414195,
+      "terminalBench": 60.1010101010101,
+      "sweAtlas": 60.21505376344089,
+      "costUsd": 4.452750169905282,
+      "costStatus": "priced",
+      "timeSeconds": 1926.29897686543,
+      "totalTokens": 18536943.2773976,
+      "turns": 405.488242641468,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "53505a729c3f149f67bdea5edc344694",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Mistral Vibe",
+      "harnessVersion": "3.1.0",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3.1.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.1.0",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3.1.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.1.0",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3.1.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.1.0",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 36.8038918757467,
+      "frontierCode": 18.8101767676768,
+      "terminalBench": 34.343434343434296,
+      "sweAtlas": 57.258064516129004,
+      "costUsd": 0.3810125286528952,
+      "costStatus": "priced",
+      "timeSeconds": 6029.1832016129,
+      "totalTokens": 9976236.20731509,
+      "turns": 103.581867057674,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "9a8c4acd21727620f6c6ce0a4d6bb514",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "Pi",
+      "harnessVersion": "0.99.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.99.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.99.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.99.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.99.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.99.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.99.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 21.2053853046595,
+      "frontierCode": 19.2450252525252,
+      "terminalBench": 8.08080808080808,
+      "sweAtlas": 36.2903225806452,
+      "costUsd": 0.11366298978026668,
+      "costStatus": "priced",
+      "timeSeconds": 1136.04370234604,
+      "totalTokens": 5594171.8539155,
+      "turns": 58.5691321820354,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "8722627839efa6fb2bcdad00c61243aa",
+      "model": "GPT-6 Luna (Max)",
+      "effort": "미명시",
+      "provider": "OpenAI",
+      "harness": "Devin CLI",
+      "harnessVersion": "3000.11.234",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 17.9859435755403,
+      "frontierCode": 20.6652272727273,
+      "terminalBench": 13.1313131313131,
+      "sweAtlas": 20.161290322580598,
+      "costUsd": 0.19802414326478046,
+      "costStatus": "priced",
+      "timeSeconds": 1334.93590450201,
+      "totalTokens": 11042160.5394265,
+      "turns": 62.582871728033,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "537f87161342041f30c641448bc50d80",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Codex",
+      "harnessVersion": "0.159.3",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.159.3",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.159.3",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.159.3",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.159.3",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.159.3",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.159.3",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 27.7823055827088,
+      "frontierCode": 15.1243686868687,
+      "terminalBench": 21.7171717171717,
+      "sweAtlas": 46.505376344086,
+      "costUsd": 0.5920991393153732,
+      "costStatus": "priced",
+      "timeSeconds": 5505.00950279678,
+      "totalTokens": 17987497.5855871,
+      "turns": 133.907570326925,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "1a01cc82b1cc49d878a39abd10332271",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Copilot CLI",
+      "harnessVersion": "1.0.85",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.0.85",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.85",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.0.85",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.85",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.0.85",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.85",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 35.1931796459216,
+      "frontierCode": 15.151060606060602,
+      "terminalBench": 35.8585858585859,
+      "sweAtlas": 54.5698924731183,
+      "costUsd": 0.4690539285249199,
+      "costStatus": "priced",
+      "timeSeconds": 4762.47210902031,
+      "totalTokens": 13206329.5936516,
+      "turns": 229.245166720973,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "0f1d2103f6d103bd8a53a5b62d0c7853",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Muse Code",
+      "harnessVersion": "1.4.20-R8619.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.4.20-R8619.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.20-R8619.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.4.20-R8619.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.20-R8619.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.4.20-R8619.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.20-R8619.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 32.4429852286304,
+      "frontierCode": 17.465808080808102,
+      "terminalBench": 28.7878787878788,
+      "sweAtlas": 51.075268817204304,
+      "costUsd": 0.8023375555863086,
+      "costStatus": "priced",
+      "timeSeconds": 5142.71121622135,
+      "totalTokens": 22019472.5660639,
+      "turns": 246.344352846792,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "a4291647f76dc1a9477ff2298d9ed924",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.296",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.296",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.296",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.296",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.296",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.296",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.296",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 38.947292820679905,
+      "frontierCode": 18.7724747474747,
+      "terminalBench": 42.4242424242424,
+      "sweAtlas": 55.6451612903226,
+      "costUsd": 0.5847214803437868,
+      "costStatus": "priced",
+      "timeSeconds": 4068.26429382535,
+      "totalTokens": 14759466.2536114,
+      "turns": 170.329124579125,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "028d3cd51f559101d7c9850e48d97c20",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Kimi Code CLI",
+      "harnessVersion": "0.43.0",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.43.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.43.0",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.43.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.43.0",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.43.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.43.0",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 37.4553918214402,
+      "frontierCode": 18.5734090909091,
+      "terminalBench": 37.878787878787904,
+      "sweAtlas": 55.91397849462369,
+      "costUsd": 0.5555915282249497,
+      "costStatus": "priced",
+      "timeSeconds": 4469.18676346801,
+      "totalTokens": 14561688.6903171,
+      "turns": 264.755702183122,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "9dcfa6581ac43bf4b2143d9fcaed8caa",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "OpenCode",
+      "harnessVersion": "2.2.5",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.2.5",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.2.5",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.2.5",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.2.5",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.2.5",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.2.5",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 22.8707168458781,
+      "frontierCode": 22.3837373737374,
+      "terminalBench": 12.6262626262626,
+      "sweAtlas": 33.6021505376344,
+      "costUsd": 0.16358884704784749,
+      "costStatus": "priced",
+      "timeSeconds": 1221.79656106767,
+      "totalTokens": 7307252.59908222,
+      "turns": 65.3195666340828,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "da3088d1680debe97b7b536e6908c548",
+      "model": "Mistral Large 4",
+      "effort": "medium",
+      "provider": "Mistral AI",
+      "harness": "Mistral Vibe",
+      "harnessVersion": "3.0.0-v14",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 29.6112186379928,
+      "frontierCode": 17.947373737373702,
+      "terminalBench": 26.2626262626263,
+      "sweAtlas": 44.623655913978496,
+      "costUsd": 1.02273104493918,
+      "costStatus": "priced",
+      "timeSeconds": 2583.09435627783,
+      "totalTokens": 7734756.91965353,
+      "turns": 95.8465569675247,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "dfd188afcae3249e8cbe71d4aa258568",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "GitHub Copilot CLI",
+      "harnessVersion": "1.0.85",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.0.85",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.85",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.0.85",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.85",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.0.85",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.85",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 21.1120022808732,
+      "frontierCode": 20.7732828282828,
+      "terminalBench": 11.1111111111111,
+      "sweAtlas": 31.4516129032258,
+      "costUsd": 0.1572089555512118,
+      "costStatus": "priced",
+      "timeSeconds": 1597.451507087,
+      "totalTokens": 7179606.23450907,
+      "turns": 220.429102856522,
+      "retainedAttempts": 963,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "9cb2ff4cbf2f3b86ad32c066a7ef0e86",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "Qwen Code",
+      "harnessVersion": "0.26.9",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.26.9",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.26.9",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.26.9",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.26.9",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.26.9",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.26.9",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 17.150238948626,
+      "frontierCode": 17.522727272727302,
+      "terminalBench": 11.6161616161616,
+      "sweAtlas": 22.311827956989198,
+      "costUsd": 0.16936169040922974,
+      "costStatus": "priced",
+      "timeSeconds": 1839.36124873737,
+      "totalTokens": 7368000.19186489,
+      "turns": 60.9931981101336,
+      "retainedAttempts": 963,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "1c8122baf8cdaeecb765871a36701037",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "Mistral Vibe",
+      "harnessVersion": "3.1.0",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3.1.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.1.0",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3.1.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.1.0",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3.1.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.1.0",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 21.3530167264038,
+      "frontierCode": 17.7573232323232,
+      "terminalBench": 15.656565656565698,
+      "sweAtlas": 30.645161290322598,
+      "costUsd": 0.2264507848656755,
+      "costStatus": "priced",
+      "timeSeconds": 1956.62445982676,
+      "totalTokens": 10257673.9004154,
+      "turns": 96.2849733898121,
+      "retainedAttempts": 964,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "ccbc84fee48d3dad8838002184be5448",
+      "model": "GLM-5.3-Flash",
+      "effort": "미명시",
+      "provider": "Z.ai",
+      "harness": "Devin CLI",
+      "harnessVersion": "3000.11.234",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.234",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 36.3621358748778,
+      "frontierCode": 18.1528787878788,
+      "terminalBench": 36.363636363636395,
+      "sweAtlas": 54.5698924731183,
+      "costUsd": 0.9057324334127104,
+      "costStatus": "priced",
+      "timeSeconds": 2690.54669251656,
+      "totalTokens": 25887695.9549799,
+      "turns": 145.779053980667,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "580ca1c6ed3818b292db409a5422192b",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "Grok Build",
+      "harnessVersion": "1.0.30",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.0.30",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.30",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.0.30",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.30",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.0.30",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.30",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 24.7643105789074,
+      "frontierCode": 20.798308080808102,
+      "terminalBench": 16.6666666666667,
+      "sweAtlas": 36.8279569892473,
+      "costUsd": 0.27782708582886734,
+      "costStatus": "priced",
+      "timeSeconds": 1588.92656981101,
+      "totalTokens": 13553015.5300587,
+      "turns": 194.973444118605,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "9f43d3f7d2b5d32942a5e3409b4e8a64",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "Muse Code",
+      "harnessVersion": "1.4.14-R7309.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.14-R7309.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 23.2038780275877,
+      "frontierCode": 17.469242424242402,
+      "terminalBench": 12.6262626262626,
+      "sweAtlas": 39.5161290322581,
+      "costUsd": 0.6156687004046455,
+      "costStatus": "priced",
+      "timeSeconds": 4237.89929621484,
+      "totalTokens": 26939245.0817856,
+      "turns": 259.339276040384,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "824e2e0e0a0c18bd6dd031ab569a8088",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "mini-swe-agent",
+      "harnessVersion": "2.4.6",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.4.6",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.4.6",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.4.6",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.4.6",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.4.6",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.4.6",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 37.886279732812,
+      "frontierCode": 16.0293181818182,
+      "terminalBench": 40.9090909090909,
+      "sweAtlas": 56.720430107526894,
+      "costUsd": 0.645735463555965,
+      "costStatus": "priced",
+      "timeSeconds": 5733.67672404944,
+      "totalTokens": 18378082.7079125,
+      "turns": 136.014371355835,
+      "retainedAttempts": 960,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "6c628b1c977e8577c72675a117254587",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "Kimi Code CLI",
+      "harnessVersion": "0.43.0",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.43.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.43.0",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.43.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.43.0",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.43.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.43.0",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 20.383876398392502,
+      "frontierCode": 22.3116161616162,
+      "terminalBench": 14.6464646464646,
+      "sweAtlas": 24.1935483870968,
+      "costUsd": 0.3360543932423373,
+      "costStatus": "priced",
+      "timeSeconds": 2674.25462303139,
+      "totalTokens": 14247707.0490116,
+      "turns": 183.81440751602,
+      "retainedAttempts": 964,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "f45d850dff25dbb0c4d04ff33c2dd83a",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Opencode",
+      "harnessVersion": "2.0.30",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.0.30",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.0.30",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.0.30",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.0.30",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.0.30",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.0.30",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 38.5302460084718,
+      "frontierCode": 19.305303030303,
+      "terminalBench": 40.9090909090909,
+      "sweAtlas": 55.376344086021504,
+      "costUsd": 0.6006969859793404,
+      "costStatus": "priced",
+      "timeSeconds": 4355.29985024981,
+      "totalTokens": 17161207.4010264,
+      "turns": 116.899587270555,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "bee6601c0f98dfc96670b3f571896461",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Qwen Code",
+      "harnessVersion": "0.26.9",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.26.9",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.26.9",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.26.9",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.26.9",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.26.9",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.26.9",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 34.749955740197706,
+      "frontierCode": 16.8516919191919,
+      "terminalBench": 32.8282828282828,
+      "sweAtlas": 54.5698924731183,
+      "costUsd": 0.5425005568270269,
+      "costStatus": "priced",
+      "timeSeconds": 5269.1225171337,
+      "totalTokens": 15351990.2110894,
+      "turns": 107.757820136852,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "3a3258eaf545a337b6138a06e5e7f743",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.318",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.318",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.318",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.318",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.318",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.318",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.318",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 22.215931356576498,
+      "frontierCode": 22.138181818181803,
+      "terminalBench": 10.1010101010101,
+      "sweAtlas": 34.4086021505376,
+      "costUsd": 0.17850353848202455,
+      "costStatus": "priced",
+      "timeSeconds": 1381.36911534702,
+      "totalTokens": 9203352.03217661,
+      "turns": 83.7982241772564,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "8af1e279b720966f0d7d0edb8de49b56",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Pi",
+      "harnessVersion": "0.99.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.99.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.99.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.99.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.99.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.99.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.99.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 29.843260834148,
+      "frontierCode": 15.4502777777778,
+      "terminalBench": 26.7676767676768,
+      "sweAtlas": 47.3118279569893,
+      "costUsd": 0.41095167960326157,
+      "costStatus": "priced",
+      "timeSeconds": 3450.30283441946,
+      "totalTokens": 11417700.1797817,
+      "turns": 105.974611708483,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "e95951bb3d47e678e458c095051a40b5",
+      "model": "GLM-5.3-Flash",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Grok Build",
+      "harnessVersion": "1.0.70",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.0.70",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.70",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.0.70",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.70",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.0.70",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.70",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 35.428769957640895,
+      "frontierCode": 16.5013636363636,
+      "terminalBench": 33.3333333333333,
+      "sweAtlas": 56.4516129032258,
+      "costUsd": 0.5886568752202975,
+      "costStatus": "priced",
+      "timeSeconds": 7134.62292731074,
+      "totalTokens": 16455398.4154448,
+      "turns": 142.597453024872,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "3f41f2dc009ca8115d3ac2793a0aa4c5",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "DeepSeek Harness",
+      "harnessVersion": "0.2.1rc2",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 21.9135635929184,
+      "frontierCode": 22.3715151515152,
+      "terminalBench": 11.1111111111111,
+      "sweAtlas": 32.258064516129,
+      "costUsd": 0.35488863115074776,
+      "costStatus": "priced",
+      "timeSeconds": 1502.4322420984,
+      "totalTokens": 18082675.5646519,
+      "turns": 104.491908330618,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "b2557f69840e380290b64385d1fb71dd",
+      "model": "GPT-6 Luna",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "mini-swe-agent",
+      "harnessVersion": "2.4.6",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.4.6",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.4.6",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.4.6",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.4.6",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.4.6",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.4.6",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 25.0539668187249,
+      "frontierCode": 23.923712121212102,
+      "terminalBench": 14.1414141414141,
+      "sweAtlas": 37.0967741935484,
+      "costUsd": 0.16017974401548615,
+      "costStatus": "priced",
+      "timeSeconds": 1434.07787699576,
+      "totalTokens": 7925331.44058868,
+      "turns": 71.7672966221353,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "98e53b1f02eee089dc8221078e300b3e",
+      "model": "Claude Fable 5.1",
+      "effort": "Max, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.263 / 2.1.259",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.263",
+            "dateReleased": "2026-09-06"
+          },
+          "max": {
+            "version": "2.1.263",
+            "dateReleased": "2026-09-06"
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.259",
+            "dateReleased": "2026-09-02"
+          },
+          "max": {
+            "version": "2.1.259",
+            "dateReleased": "2026-09-02"
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.263",
+            "dateReleased": "2026-09-06"
+          },
+          "max": {
+            "version": "2.1.263",
+            "dateReleased": "2026-09-06"
+          }
+        }
+      },
+      "index": 52.489956554795306,
+      "frontierCode": 32.9912121212121,
+      "terminalBench": 58.0808080808081,
+      "sweAtlas": 66.3978494623656,
+      "costUsd": 11.704592829641319,
+      "costStatus": "priced",
+      "timeSeconds": 2180.71278722711,
+      "totalTokens": 6684287.3322472,
+      "turns": 44.0003801455414,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 4.8",
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "2b8b120200b4dc63bb579d5a53b52b70",
+      "model": "Claude Haiku 5.5",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.289",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.289",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.289",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.289",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.289",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.289",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.289",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 29.5910380688606,
+      "frontierCode": 23.0839646464646,
+      "terminalBench": 31.818181818181802,
+      "sweAtlas": 33.8709677419355,
+      "costUsd": 2.25403965932735,
+      "costStatus": "priced",
+      "timeSeconds": 4645.86465452916,
+      "totalTokens": 12414138.9248669,
+      "turns": 109.257358531552,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "e594775f1aa1026d8fa9385fa35f68b4",
+      "model": "Claude Opus 5.5",
+      "effort": "Max, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.280",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.280",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.280",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.280",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.280",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.280",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.280",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 58.158632290648406,
+      "frontierCode": 43.969217171717204,
+      "terminalBench": 64.6464646464646,
+      "sweAtlas": 65.8602150537634,
+      "costUsd": 12.613182516098568,
+      "costStatus": "priced",
+      "timeSeconds": 3919.20593746606,
+      "totalTokens": 15885265.6600141,
+      "turns": 159.107716954491,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 4.8",
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "6e872dc3aa0bc90635d8ae831e28f074",
+      "model": "Qwen3.8 Max",
+      "effort": "미명시",
+      "provider": "Alibaba / Qwen",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.266 / 2.1.224 / 2.1.236 / 2.1.261",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.266",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.266",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.224",
+            "dateReleased": "2026-08-07"
+          },
+          "max": {
+            "version": "2.1.236",
+            "dateReleased": "2026-08-19"
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.261",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "2.1.261",
+            "dateReleased": "2026-09-04"
+          }
+        }
+      },
+      "index": 32.7277079939177,
+      "frontierCode": 24.8286111111111,
+      "terminalBench": 17.171717171717198,
+      "sweAtlas": 56.18279569892481,
+      "costUsd": 4.02533866949029,
+      "costStatus": "priced",
+      "timeSeconds": 4886.40335758119,
+      "totalTokens": 9635768.59328625,
+      "turns": 118.844124453802,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "4d278d53a18fbdcb5138d11466ea0b1b",
+      "model": "Claude Sonnet 5.5",
+      "effort": "Max, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.280",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.280",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.280",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.280",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.280",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.280",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.280",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 56.3314945150429,
+      "frontierCode": 39.0906060606061,
+      "terminalBench": 65.6565656565656,
+      "sweAtlas": 64.24731182795699,
+      "costUsd": 11.39857189877927,
+      "costStatus": "priced",
+      "timeSeconds": 5207.27759492777,
+      "totalTokens": 26365824.8076328,
+      "turns": 249.40720375801,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 4.8"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "b4fbcf18275aad4049cd12448d37af9f",
+      "model": "Step 5 Preview",
+      "effort": "미명시",
+      "provider": "StepFun",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.220",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.220",
+            "dateReleased": "2026-07-24"
+          },
+          "max": {
+            "version": "2.1.220",
+            "dateReleased": "2026-07-24"
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.220",
+            "dateReleased": "2026-07-24"
+          },
+          "max": {
+            "version": "2.1.220",
+            "dateReleased": "2026-07-24"
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.220",
+            "dateReleased": "2026-07-24"
+          },
+          "max": {
+            "version": "2.1.220",
+            "dateReleased": "2026-07-24"
+          }
+        }
+      },
+      "index": 35.7861713913327,
+      "frontierCode": 18.453333333333298,
+      "terminalBench": 30.303030303030297,
+      "sweAtlas": 58.6021505376344,
+      "costUsd": 5.992552436899545,
+      "costStatus": "priced",
+      "timeSeconds": 3570.85496548821,
+      "totalTokens": 24489158.7724557,
+      "turns": 147.261241446725,
+      "retainedAttempts": 964,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "4553886307abc03b6a785a5e0a54bcec",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "effort": "max",
+      "provider": "DeepSeek",
+      "harness": "DeepSeek Harness",
+      "harnessVersion": "0.2.1rc2",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.2.1rc2",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 36.8337115781471,
+      "frontierCode": 20.6591666666667,
+      "terminalBench": 28.282828282828298,
+      "sweAtlas": 61.559139784946204,
+      "costUsd": 0.320957200254154,
+      "costStatus": "priced",
+      "timeSeconds": 1886.65473300206,
+      "totalTokens": 16687151.2383513,
+      "turns": 99.4358368632562,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "5dfda0c81da51afcbeb49869c14445b2",
+      "model": "Claude Opus 5.5 Max + GPT-6 Luna High",
+      "effort": "미명시",
+      "provider": "Anthropic + OpenAI",
+      "harness": "Devin Fusion CLI",
+      "harnessVersion": "3000.11.34 / 3000.11.31",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3000.11.34",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.34",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3000.11.31",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.31",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3000.11.31",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3000.11.31",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 58.403088954056706,
+      "frontierCode": 44.3034343434343,
+      "terminalBench": 62.626262626262594,
+      "sweAtlas": 68.2795698924731,
+      "costUsd": 8.75258496053315,
+      "costStatus": "priced",
+      "timeSeconds": 3295.79104990768,
+      "totalTokens": 12394556.2136418,
+      "turns": 110.959405886825,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 5",
+        "Claude Opus 4.8"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "8180f45e6f53fc70033de79909aa3b6c",
+      "model": "Muse Spark 1.3",
+      "effort": "max",
+      "provider": "Meta",
+      "harness": "Muse Code",
+      "harnessVersion": "1.0.3-R2198.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.0.3-R2198.1",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.0.3-R2198.1",
+            "dateReleased": "2026-09-04"
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.0.3-R2198.1",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.0.3-R2198.1",
+            "dateReleased": "2026-09-04"
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.0.3-R2198.1",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.0.3-R2198.1",
+            "dateReleased": "2026-09-04"
+          }
+        }
+      },
+      "index": 36.7706495058108,
+      "frontierCode": 21.911818181818198,
+      "terminalBench": 29.7979797979798,
+      "sweAtlas": 58.6021505376344,
+      "costUsd": 4.33726857901732,
+      "costStatus": "priced",
+      "timeSeconds": 1466.61266191485,
+      "totalTokens": 19965955.6950961,
+      "turns": 214.607391115456,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "291529f5989be92da6395f4bb93da395",
+      "model": "Kimi K3.1 Pro",
+      "effort": "max",
+      "provider": "Moonshot AI",
+      "harness": "Kimi Code CLI",
+      "harnessVersion": "2.5.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.5.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.5.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.5.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.5.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.5.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.5.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 48.638030574562805,
+      "frontierCode": 22.0219444444444,
+      "terminalBench": 67.1717171717172,
+      "sweAtlas": 56.720430107526894,
+      "costUsd": 2.9446441852492624,
+      "costStatus": "priced",
+      "timeSeconds": 2508.52910999783,
+      "totalTokens": 8893459.6281362,
+      "turns": 185.224937547518,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "5188996d2a6dad5165cdeebb51f983fe",
+      "model": "GLM-5.3",
+      "effort": "max",
+      "provider": "Z.ai",
+      "harness": "Opencode",
+      "harnessVersion": "1.18.29",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          }
+        }
+      },
+      "index": 40.117560280221596,
+      "frontierCode": 21.3464898989899,
+      "terminalBench": 40.4040404040404,
+      "sweAtlas": 58.6021505376344,
+      "costUsd": 5.409056202392271,
+      "costStatus": "priced",
+      "timeSeconds": 3167.20609188661,
+      "totalTokens": 17732690.9570164,
+      "turns": 114.009639404801,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "9820ee072540fb8c51becfc2b1f274c8",
+      "model": "Claude Fable 5.2",
+      "effort": "Xhigh, Default Fallback",
+      "provider": "Anthropic",
+      "harness": "Claude Code",
+      "harnessVersion": "2.1.291",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 58.4719045291626,
+      "frontierCode": 49.1775252525253,
+      "terminalBench": 64.1414141414142,
+      "sweAtlas": 62.0967741935484,
+      "costUsd": 15.469299652229711,
+      "costStatus": "priced",
+      "timeSeconds": 3195.41341818725,
+      "totalTokens": 9754403.10983491,
+      "turns": 94.6521125230803,
+      "retainedAttempts": 966,
+      "fallbackModels": [
+        "Claude Opus 4.8",
+        "Claude Opus 5"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "e9150db5061429910b5341e4f8bdc7a1",
+      "model": "Muse Wonder Full",
+      "effort": "max",
+      "provider": "Meta",
+      "harness": "Muse Code",
+      "harnessVersion": "1.4.5-R5426.1",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 54.477460356250695,
+      "frontierCode": 35.0192171717172,
+      "terminalBench": 59.5959595959596,
+      "sweAtlas": 68.8172043010753,
+      "costUsd": null,
+      "costStatus": "not-token-priced",
+      "timeSeconds": 2023.26472379711,
+      "totalTokens": 15707547.1206419,
+      "turns": 202.387884218529,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "7989f86ae8d744efb7608655672ab296",
+      "model": "Grok 4.7",
+      "effort": "xhigh",
+      "provider": "xAI",
+      "harness": "Grok Build",
+      "harnessVersion": "1.0.40",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.0.40",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.40",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.0.40",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.40",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.0.40",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.40",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 41.6396947974367,
+      "frontierCode": 29.6926262626263,
+      "terminalBench": 32.3232323232323,
+      "sweAtlas": 62.9032258064516,
+      "costUsd": 15.3499017442707,
+      "costStatus": "priced",
+      "timeSeconds": 2197.9586924351,
+      "totalTokens": 17067118.8290703,
+      "turns": 174.243021613989,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "ad1f505937d9446886b286573593bd42",
+      "model": "Mistral Large 4",
+      "effort": "high",
+      "provider": "Mistral AI",
+      "harness": "Mistral Vibe",
+      "harnessVersion": "3.0.0-v14",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 40.5885380688606,
+      "frontierCode": 20.470404040404,
+      "terminalBench": 42.4242424242424,
+      "sweAtlas": 58.8709677419355,
+      "costUsd": 1.34308297720647,
+      "costStatus": "priced",
+      "timeSeconds": 2942.37109107201,
+      "totalTokens": 9419483.79673075,
+      "turns": 107.277859237537,
+      "retainedAttempts": 965,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "sourceId": "f547ba043e9627fd184c2e7e5fb35998",
+      "model": "Gemini 4 Neon",
+      "effort": "xhigh",
+      "provider": "Google",
+      "harness": "Antigravity CLI",
+      "harnessVersion": "1.5.8",
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        }
+      },
+      "index": 58.639559302704505,
+      "frontierCode": 43.0252272727273,
+      "terminalBench": 65.1515151515151,
+      "sweAtlas": 67.741935483871,
+      "costUsd": 6.860329686294014,
+      "costStatus": "priced",
+      "timeSeconds": 1829.08641596068,
+      "totalTokens": 13848630.848865,
+      "turns": 177.128244813729,
+      "retainedAttempts": 966,
+      "fallbackModels": [],
+      "verifiedAt": "2026-12-01"
     }
   ]
 }

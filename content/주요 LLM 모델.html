@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="llm-table-controls.css">
-<title>주요 LLM·코딩 모델 통합 비교 — 2026-10-07</title>
+<title>주요 LLM·코딩 모델 통합 비교</title>
 <style>
 :root{--bg:#f5f7fb;--panel:#fff;--fg:#172033;--muted:#667085;--line:#d8dee9;--head:#18253d;--head2:#253552;--blue:#2563eb;--green:#087f5b;--yellow:#9a6700;--red:#b42318;--shadow:0 8px 30px rgba(15,23,42,.08)}
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",Roboto,sans-serif;line-height:1.5}
@@ -79,7 +79,7 @@ th:nth-last-child(-n+5) .metric-tip::before{left:auto;right:14px;transform:none}
 </head>
 <body><main class="page">
 <h1>주요 LLM·코딩 모델 통합 비교</h1>
-<p class="muted" style="margin:0 0 12px;font-size:12px">업데이트 <time id="llmUpdatedAt" datetime="2026-10-27">2026-10-27</time></p>
+<p class="muted" style="margin:0 0 12px;font-size:12px">업데이트 <time id="llmUpdatedAt" datetime="2026-12-01">2026-12-01</time></p>
 <section class="llm-charts" id="llmCharts" aria-labelledby="llmChartTitle">
   <div class="llm-tabs-bar">
     <button class="llm-tab-scroll" type="button" data-tab-scroll="-1" aria-label="이전 평가 지표">‹</button>
@@ -399,7 +399,6 @@ th:nth-last-child(-n+5) .metric-tip::before{left:auto;right:14px;transform:none}
   if (tierFilter && ![...tierFilter.options].some(option => option.value === '비교 비대상')) {
     tierFilter.add(new Option('비교 비대상', '비교 비대상'));
   }
-document.title = '주요 LLM·코딩 모델 통합 비교 — 2026-10-07';
   const guide = document.querySelector('.guide-grid');
   if (guide) guide.insertAdjacentHTML('beforeend', '<p><b>비교 비대상</b>: 오디오·실시간·검색 특화 모델은 일반/코딩 LLM 지표와 직접 비교할 수 없어 종합 위치를 부여하지 않았습니다.</p>');
 })();
@@ -528,7 +527,8 @@ document.title = '주요 LLM·코딩 모델 통합 비교 — 2026-10-07';
       });
     }));
     metrics.push(...[...publicMetrics.values()].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true })));
-    metrics.sort((a, b) => Number(b.column === 43) - Number(a.column === 43) || Number(b.basis === 'model') - Number(a.basis === 'model'));
+    const latestIndex = Number(table.dataset.latestIndexColumn);
+    metrics.sort((a, b) => Number(b.column === latestIndex) - Number(a.column === latestIndex) || Number(b.basis === 'model') - Number(a.basis === 'model'));
     return { metrics, records };
   }
 

@@ -145,6 +145,16 @@ test('GPT-6.2 keeps both model families, first-party access and separate v2.1 ag
   assert.throws(() => validateAgentSnapshot({...agents, records:[{...agents.records[0], index:99}]}));
 });
 
+test('AA v5.0.2 requires Terminal 4.1 and cannot reuse v5.0.1 rows', async () => {
+  const input = JSON.parse(await fs.readFile(new URL('../content/llm-model-benchmarks-v5-0-2.json', import.meta.url), 'utf8'));
+  validateModelSnapshot(input);
+  assert(input.records.some(row => row.model === 'Gemini 4 Neon' && row.index > 0));
+  const full = input.records.find(row => row.model === 'Muse Wonder Full');
+  assert.equal(full.cost, null);
+  assert.throws(() => validateModelSnapshot({...input, benchmarkVersions:{...input.benchmarkVersions, terminal:'4.0'}}));
+  assert.throws(() => validateModelSnapshot({...input, records:[{...input.records[0], version:'v5.0.1'}]}));
+});
+
 test('Cursor values keep their own evaluation/version and source label', async () => {
   const input = JSON.parse(await fs.readFile(new URL('../content/llm-cursor-benchmarks.json', import.meta.url), 'utf8'));
   validateCursorSnapshot(input);

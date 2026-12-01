@@ -77,7 +77,7 @@
     "description": "Codex·Claude Code의 모델 목록과 최신 모델 평가를 포함해 성능, 사양, 메모리 요구량을 비교합니다. 평가 환경과 제한 제공 조건을 구분합니다.",
     "category": "모델 리서치",
     "tags": ["LLM", "Codex", "Claude Code", "오픈웨이트", "로컬 모델"],
-    "referenceDate": "2026-10-13"
+    "referenceDate": "2026-12-01"
   },
   "Artificial Analysis Coding Agent Index v1.3.html": {
     "slug": "coding-agent-index",

@@ -49,6 +49,12 @@ export function installModelResearch(data) {
   addHeader('FrontierCode 2.0 ↑', 'AA 모델 평가 환경에서 실제 저장소 구현·수정 결과를 루브릭으로 채점한 점수(%). 높을수록 좋음. 에이전트 평가의 FrontierCode 1.1과 구분.', 'percent');
   addHeader('Agent FrontierCode-AA 2.0 ↑', 'Coding Agent Index v2.1의 실제 저장소 수정 평가(%). Codex 등 실행기에서 132개 과제를 3회 시도한 평균. 모델 평가의 FrontierCode 2.0·이전 Agent 1.1과 별도.', 'percent');
   header.lastElementChild.dataset.basis = 'agent';
+  const latestIndexColumn = header.cells.length;
+  addHeader('AA Intelligence v5.0.2 ↑', 'AA 모델 평가의 종합 지수. Terminal-Bench 4.1과 재채점한 FrontierCode-AA 2.0을 반영. 같은 판본 안에서 비교.', 'number');
+  addHeader('AA Cost / task v5.0.2 ↓', 'AA v5.0.2 평가 한 과제당 평균 API 비용(USD). 공개 토큰 단가가 없는 모델은 미산출.', 'money');
+  addHeader('AA Terminal 4.1 ↑', 'AA 모델 평가의 터미널 작업 성공률(%). 이전 Terminal-Bench 4.0 및 코딩 에이전트 실행 결과와 구분.', 'percent');
+  addHeader('FrontierCode 2.0 재채점 ↑', 'AA v5.0.2의 저장소 수정 과제 점수(%). 변경된 판정 기준으로 재채점한 결과.', 'percent');
+  table.dataset.latestIndexColumn = String(latestIndexColumn);
   for (let index = 10; index <= 17; index += 1) header.cells[index].dataset.basis = 'agent';
   header.cells[10].querySelector('.metric-tip').textContent = 'Coding Agent Index ↑';
   header.cells[10].querySelector('.metric-tip').dataset.tip = 'AA 코딩 에이전트 종합 점수. v1.5: DeepSWE 1.1 / TB4.0 / SWE-Atlas-QnA. v2.0: FrontierCode 1.1 / TB4.0 / SWE-Atlas-QnA-AA. v2.1: FrontierCode-AA 2.0 / TB4.1 / SWE-Atlas-QnA-AA. 각 3개 구성 평가의 동일 가중 평균. 평가판별 행·차트 분리, 직접 증감 비교 금지. AA Intelligence와 다름.';
@@ -110,12 +116,12 @@ export function installModelResearch(data) {
       row.cells[8].title = '공식 제공 목록 / 동일 모델 AA 사양 · ' + facts[0].source;
     }
   };
-  const availabilityText = model => toolNames[model.tool] + (model.restricted ? ' · 승인 계정' : model.status === '종료 예정' ? ' · 종료 예정' : '');
+  const availabilityText = model => toolNames[model.tool] + (model.restricted ? ' · 승인 계정' : ['종료 예정', '제공 종료'].includes(model.status) ? ' · ' + model.status : '');
   const tagModel = (row, model) => {
     if (!model) return;
     row.dataset.tools = model.tool;
     row.dataset.modelId = model.id;
-    row.dataset.availability = model.restricted ? 'restricted' : model.status === '종료 예정' ? 'ending' : 'active';
+    row.dataset.availability = model.restricted ? 'restricted' : model.status === '제공 종료' ? 'retired' : model.status === '종료 예정' ? 'ending' : 'active';
     row.dataset.status = model.status;
     textCell(row, 6, model.status);
     textCell(row, 27, availabilityText(model));
@@ -212,6 +218,10 @@ export function installModelResearch(data) {
   const modelMetrics = [[28,'index'],[29,'briefcase'],[30,'automation'],[31,'terminal'],[32,'scicode'],[33,'cost'],[36,'lcr'],[42,'mmmuPro']];
   const modelMetricsV5 = [...modelMetrics.filter(([column]) => column !== 28 && column !== 33), [43,'index'],[44,'cost'],[45,'frontierCode20']];
   const money = value => '$' + (value < .01 ? Number(value.toPrecision(3)).toString() : value.toFixed(2));
+  const modelMetricsV502 = [[47,'index'], [48,'cost'], [49,'terminal'], [50,'frontierCode20'],
+    [29,'briefcase'], [30,'automation'], [32,'scicode'], [36,'lcr'], [42,'mmmuPro']];
+  const metricsFor = snapshot => snapshot === data.verifiedModelsV502 ? modelMetricsV502
+    : snapshot === data.verifiedModelsV5 ? modelMetricsV5 : modelMetrics;
   const installVerifiedModel = (record, row, original, snapshot = data.verifiedModels) => {
     const verifiedAt = record.verifiedAt || snapshot.verifiedAt;
     row.dataset.aa = '1'; row.dataset.modelEvaluation = '1'; row.dataset.sourceId = record.sourceId;
@@ -219,12 +229,15 @@ export function installModelResearch(data) {
     row.dataset.benchmark = snapshot.suite;
     if (!original) row.dataset.recordId = 'model:verified:' + record.sourceId;
     textCell(row, 2, record.name);
-    textCell(row, 8, contextOf(record.model));
+    const currentEdition = snapshot === data.verifiedModelsV502;
+    textCell(row, 8, currentEdition && record.contextTokens != null ? record.contextTokens.toLocaleString('en-US') : contextOf(record.model));
+    if (currentEdition && record.release) textCell(row, 3, record.release);
+    if (record.officialSource) linkTo(row, record.officialSource, '제조사 원문');
     if (record.isOpenWeights) {
       row.dataset.local = '1'; row.dataset.access = '오픈웨이트 + API'; textCell(row, 5, '오픈웨이트 + API');
       if (record.parameters != null) textCell(row, 7, record.parameters + 'B' + (record.activeParameters != null ? ' / ' + record.activeParameters + 'B' : ''));
     }
-    const metrics = snapshot === data.verifiedModelsV5 ? modelMetricsV5 : modelMetrics;
+    const metrics = metricsFor(snapshot);
     metrics.forEach(([column, key]) => {
       const cell = row.cells[column];
       const previous = column === 42 ? undefined : original?.values[column === 36 ? 8 : column - 28];
@@ -262,16 +275,16 @@ export function installModelResearch(data) {
     const row = [...body.rows].find(item => item.dataset.recordId === original.id);
     installVerifiedModel(candidates[0], row, original);
   });
-  [data.verifiedModels, data.verifiedModelsV5].forEach(snapshot => snapshot.records.forEach(record => {
+  [data.verifiedModels, data.verifiedModelsV5, data.verifiedModelsV502].forEach(snapshot => snapshot.records.forEach(record => {
     // The same AA source ID can occur in both editions; v5 gets a separate row.
-    const isV5 = snapshot === data.verifiedModelsV5;
+    const isV5 = snapshot !== data.verifiedModels;
     if (!isV5 && usedModelRecords.has(record.sourceId)) return;
-    const metrics = isV5 ? modelMetricsV5 : modelMetrics;
+    const metrics = metricsFor(snapshot);
     const measurable = (!record.estimated && record.index != null) || metrics.some(([,key]) => key !== 'index' && record[key] != null);
     if (!measurable) return;
     const row = makeRow(providerNames[record.provider] || record.provider, record.name, 'AA 모델 평가');
     installVerifiedModel(record, row, undefined, snapshot);
-    if (isV5) row.dataset.recordId = 'model:v5:' + record.sourceId;
+    if (isV5) row.dataset.recordId = (snapshot === data.verifiedModelsV502 ? 'model:v5.0.2:' : 'model:v5:') + record.sourceId;
   }));
   data.verifiedCursor.records.forEach(record => {
     const cursorVerifiedAt = record.verifiedAt || data.verifiedCursor.verifiedAt;
@@ -392,6 +405,7 @@ export function installModelResearch(data) {
   table.dataset.verifiedAgentV2Records = String(data.verifiedAgentsV2.records.length);
   table.dataset.verifiedAgentV21Records = String(data.verifiedAgentsV21.records.length);
   table.dataset.verifiedModelRecords = String(usedModelRecords.size);
+  table.dataset.verifiedModelV502Records = String(data.verifiedModelsV502.records.length);
   table.dataset.verifiedCursorRecords = String(data.verifiedCursor.records.length);
   table.dataset.offeringRecords = String(data.offerings.records.length);
   table.dataset.developerRecords = String(data.developerRows.length);

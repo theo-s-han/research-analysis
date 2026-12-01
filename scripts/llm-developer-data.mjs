@@ -40,14 +40,15 @@ export function validateAgentSnapshot(snapshot) {
 }
 
 export function validateModelSnapshot(snapshot) {
-  const v5 = snapshot.suite === 'AA Intelligence Index v5.0.1';
+  const v502 = snapshot.suite === 'AA Intelligence Index v5.0.2';
+  const v5 = v502 || snapshot.suite === 'AA Intelligence Index v5.0.1';
   if (snapshot.source !== 'https://artificialanalysis.ai/models'
       || snapshot.methodology !== 'https://artificialanalysis.ai/methodology/intelligence-benchmarking'
       || (!v5 && snapshot.suite !== 'AA Intelligence Index v4.3.2')
       || !/^\d{4}-\d{2}-\d{2}$/.test(snapshot.verifiedAt)
       || !/^\d{4}-\d{2}-\d{2}$/.test(snapshot.updatedAt)
       || snapshot.benchmarkVersions?.briefcase !== '1.1'
-      || snapshot.benchmarkVersions?.terminal !== '4.0'
+      || snapshot.benchmarkVersions?.terminal !== (v502 ? '4.1' : '4.0')
       || snapshot.benchmarkVersions?.lcr !== '1.1'
       || (v5 && snapshot.benchmarkVersions?.frontierCode !== '2.0')) throw new Error('Unverified model snapshot');
   const ids = new Set(), slugs = new Set();
@@ -56,7 +57,7 @@ export function validateModelSnapshot(snapshot) {
         || row.source !== 'https://artificialanalysis.ai/models/' + row.slug
         || !row.model || !row.name || !row.effort || !row.provider
         || typeof row.estimated !== 'boolean' || typeof row.isOpenWeights !== 'boolean'
-        || (v5 && row.version !== 'v5.0.1')
+        || (v5 && row.version !== (v502 ? 'v5.0.2' : 'v5.0.1'))
         || !Array.isArray(row.evaluationSlugs)) throw new Error('Invalid model provenance');
     ids.add(row.sourceId); slugs.add(row.slug);
     for (const key of ['index', 'briefcase', 'cost', 'contextTokens', 'parameters', 'activeParameters']) {
