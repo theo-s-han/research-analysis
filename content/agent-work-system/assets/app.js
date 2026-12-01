@@ -13,7 +13,6 @@
  };
  toggle.addEventListener('click',()=>document.body.classList.contains('nav-open')?closeMenu():openMenu());
  backdrop.addEventListener('click',()=>closeMenu());
- sidebar.addEventListener('click',event=>{if(mobile.matches&&event.target.closest('a[href^="#"]'))closeMenu(false);});
  mobile.addEventListener('change',()=>closeMenu(false));closeMenu(false);
  document.addEventListener('keydown',e=>{
   if(!document.body.classList.contains('nav-open'))return;

@@ -10,7 +10,7 @@
 .work-essay .topic-panels .work-section > h2 {font-size:1.2rem;color:var(--work-ink);line-height:1.55;margin:0 0 11px}
 .work-section > p,.work-notes dd {font-size:.93rem}
 .work-section > p {max-width:77ch;margin:0 0 7px}
-.work-tools span {color:#335e49}
+.work-tools a {color:#335e49;text-decoration:underline;text-underline-offset:3px}
 .work-essay section[id] {scroll-margin-top:1rem}
 .work-path+.work-path {margin-top:27px;padding-top:20px;border-top:1px solid var(--work-line)}
 .work-path h3 {font-size:1.02rem;line-height:1.5;font-weight:650;color:var(--work-ink);margin:0 0 6px}
