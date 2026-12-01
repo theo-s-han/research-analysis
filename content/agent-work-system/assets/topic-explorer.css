@@ -1,0 +1,85 @@
+/* Topic navigation inside the guide's existing shell. */
+.content.operating-report,.content:has(> .topic-explorer[data-usage-guide],> .work-essay) {max-width:1210px}
+.topic-explorer {display:grid;grid-template-columns:minmax(154px,202px) minmax(0,1fr);gap:clamp(20px,2.8vw,42px);align-items:start}
+.topic-menu {position:sticky;top:24px;display:grid;border:1px solid var(--line);border-radius:9px;background:#f7f9f7;overflow:hidden}
+.topic-menu a {padding:13px 16px;color:#354b3d;border-bottom:1px solid var(--line)}
+.topic-menu a:last-child {border-bottom:0}
+.topic-menu a:hover {background:#e8efea}
+.topic-menu a:focus-visible {outline-offset:-3px}
+.topic-menu a[aria-current] {background:#2c493d;color:white}
+.topic-menu strong {display:block}
+.topic-menu strong {font-size:15px;font-weight:650}
+.topic-panels {min-width:0}
+.topic-panels > .report-section {padding:0 0 20px;margin:0 0 24px;scroll-margin-top:20px}
+.topic-panels > .report-section:last-child {margin-bottom:0}
+.topic-panels > .report-section:focus {outline:0}
+.topic-panels > .report-section > h2 {
+  margin:0 0 6px;color:#264839;
+  font-size:clamp(1.375rem,2vw,1.75rem);font-weight:700;line-height:1.35
+}
+.topic-panels .section-illustration {display:flex;flex-direction:column;margin:0 0 16px}
+.topic-panels .section-illustration figcaption {
+  order:-1;margin:0 0 16px;color:var(--muted);
+  font-size:.9375rem;font-weight:400;line-height:1.65
+}
+.topic-panels .section-illustration .flow-image-link {border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.topic-panels .outline-groups,.topic-panels .flow-steps {gap:0;padding:0}
+.topic-panels .branch-title {
+  font-size:clamp(1.0625rem,1.25vw,1.125rem);font-weight:650;line-height:1.5;color:var(--ink)
+}
+.topic-explorer .topic-panels :is(h2,.branch-title,.section-illustration figcaption,.report-list,.flow-step > strong,.flow-description,.progress-summary p,.flow-figure > figcaption,.flow-shot > span) {font-size:.875rem}
+.topic-explorer .topic-panels :is(.branch-title,.flow-step > strong) {font-weight:600}
+.topic-explorer .topic-panels :is(.report-list,.flow-description) {line-height:1.7;color:#49564e}
+.topic-explorer #progress .case-list {margin:8px 0 16px}
+.topic-explorer #progress .case-list li {padding:9px 12px}
+.topic-explorer #progress .case-list :is(strong,p) {display:inline;font-size:.875rem;line-height:1.65}
+.topic-explorer #progress .case-list strong {margin-inline-end:.6em}
+.feature-screenshot {margin:8px 0 18px}
+.feature-screenshot a {display:inline-block;max-width:100%;border:1px solid var(--line);border-radius:6px;overflow:hidden;vertical-align:top;cursor:zoom-in}
+.feature-screenshot img {display:block;max-width:100%;height:auto}
+.feature-screenshot figcaption {margin-top:6px;color:var(--muted);font-size:.875rem;line-height:1.6}
+.topic-detail {border-bottom:1px solid var(--line)}
+.topic-detail summary {cursor:pointer;list-style:none;display:flex;align-items:center;gap:16px;padding:12px 3px}
+.topic-detail summary::-webkit-details-marker {display:none}
+.topic-detail summary::after {content:"";width:7px;height:7px;flex:none;border:solid #536c5b;border-width:0 1.5px 1.5px 0;margin:0 5px 3px auto;transform:rotate(45deg)}
+.topic-detail[open] > summary::after {transform:rotate(225deg);margin-bottom:-3px}
+.topic-detail summary:hover .branch-title {color:#24593b;text-decoration:underline;text-underline-offset:3px}
+.topic-panels .topic-detail .report-list {margin:0 0 13px;padding-inline-start:24px}
+.topic-panels .flow-steps {counter-reset:workroom-step}
+.topic-panels .flow-step {counter-increment:workroom-step}
+.topic-panels .flow-step .topic-detail summary::before {content:counter(workroom-step,decimal-leading-zero);font-size:12px;color:#526d5b;font-variant-numeric:tabular-nums}
+.topic-explorer[data-usage-guide] #background > .report-list {margin:8px 0 18px}
+.topic-explorer[data-usage-guide] #background .section-illustration img {max-height:clamp(270px,48vh,490px);object-fit:contain;background:white}
+.topic-explorer[data-usage-guide] #background .section-illustration figcaption {order:0;margin:7px 0 0}
+.topic-explorer[data-usage-guide] #background .document-reference img {max-width:100%;max-height:48vh;object-fit:contain;object-position:left}
+.topic-explorer[data-usage-guide] .section-illustration a {width:100%;cursor:zoom-in}
+.topic-explorer[data-usage-guide] .flow-steps:has(.topic-detail) {grid-template-columns:minmax(0,1fr)}
+.topic-explorer[data-usage-guide] .flow-step:has(> .topic-detail)::after,
+.topic-detail > .flow-number {display:none}
+.topic-detail > .flow-description {display:block}
+.topic-explorer[data-usage-guide] .flow-step {padding:0;border:0;background:transparent}
+.topic-explorer[data-usage-guide] .topic-detail .flow-description {margin:0 0 12px}
+.topic-explorer[data-usage-guide] .topic-detail .flow-shots {margin:0 0 16px}
+.topic-panels .flow-step .topic-detail :is(.report-list,.flow-description) {margin-inline-start:1.875rem}
+@media screen and (max-width:1000px) {
+  .topic-explorer {grid-template-columns:minmax(0,1fr);gap:20px}
+  .topic-menu {position:static;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .topic-menu:has(> a:nth-child(5)) {grid-template-columns:repeat(auto-fit,minmax(104px,1fr))}
+  .topic-menu a {border:0;border-inline-end:1px solid var(--line);padding:10px;text-align:center}
+  .topic-menu a:last-child {border-inline-end:0}
+}
+@media screen and (max-width:560px) {
+  .topic-menu,.topic-menu:has(> a:nth-child(5)) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic-menu a:nth-child(2n) {border-inline-end:0}
+  .topic-menu a:nth-child(-n+2) {border-bottom:1px solid var(--line)}
+  .topic-menu a:last-child:nth-child(odd) {grid-column:1/-1;border-top:1px solid var(--line)}
+  .topic-menu strong {font-size:14px}
+  .topic-panels > .report-section {scroll-margin-top:70px}
+}
+@media print {
+  .topic-explorer {display:block}
+  .topic-menu {display:none}
+  .topic-panels > section[hidden] {display:block!important}
+  .topic-panels > .report-section {break-inside:auto}
+  .topic-detail summary::after {display:none}
+}
