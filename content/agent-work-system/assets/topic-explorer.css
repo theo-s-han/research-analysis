@@ -83,3 +83,10 @@
   .topic-panels > .report-section {break-inside:auto}
   .topic-detail summary::after {display:none}
 }
+
+.guide-menu-group {margin:20px 0}
+.guide-menu-group h3 {margin:0 0 10px;color:#264839;font-size:1rem;font-weight:700}
+.guide-menu-group .feature-media {grid-column:1/-1}
+.guide-menu-group .feature-list>div {padding-block:12px}
+.service-links {margin:10px 0 0;padding-left:20px}
+.service-links a {color:#28533b;text-decoration:underline;text-underline-offset:3px}
